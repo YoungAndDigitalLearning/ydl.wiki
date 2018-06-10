@@ -7,7 +7,10 @@ Our organization: [YoungAndDigitalLearning](https://github.com/YoungAndDigitalLe
 
 Homepage: [www.ydlearning.com](http://35.185.239.7)
 
-## Submodules
+## Modules
 
-- [Frontend](https://github.com/YoungAndDigitalLearning/djangoblockchained-frontend)
-- [Backend](https://github.com/YoungAndDigitalLearning/djangoblockchained-backend)
+- [Main](https://github.com/YoungAndDigitalLearning/DjangoBlockchained)
+  - [Frontend](https://github.com/YoungAndDigitalLearning/djangoblockchained-frontend)
+  - [Backend](https://github.com/YoungAndDigitalLearning/djangoblockchained-backend)
+
+
