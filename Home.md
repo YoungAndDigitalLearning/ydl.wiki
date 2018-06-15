@@ -5,7 +5,7 @@ Welcome to our Project [DjangoBlockchained](https://github.com/YoungAndDigitalLe
 ## Links 
 Our organization: [YoungAndDigitalLearning](https://github.com/YoungAndDigitalLearning)
 
-Homepage: [www.ydlearning.ml](https://ydlearning.ml/)
+Homepage: [www.ydlearning.com](https://ydlearning.com/)
 
 ## Modules
 
