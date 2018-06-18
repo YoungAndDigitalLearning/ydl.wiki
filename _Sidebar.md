@@ -1,3 +1,3 @@
-[DjangoBlockchained](https://github.com/YoungAndDigitalLearning/DjangoBlockchained)  
-[Frontend](https://github.com/YoungAndDigitalLearning/djangoblockchained-frontend)    
-[Backend](https://github.com/YoungAndDigitalLearning/djangoblockchained-backend)
+[DjangoBlockchained](https://github.com/YoungAndDigitalLearning/ydl)  
+[Frontend](https://github.com/YoungAndDigitalLearning/ydl-front)    
+[Backend](https://github.com/YoungAndDigitalLearning/ydl-api)
