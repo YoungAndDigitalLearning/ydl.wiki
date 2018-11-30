@@ -19,9 +19,8 @@ Rest-API: [api](https://api.ydlearning.com/)
 
 API-Documentation: 
 
-[swagger](https://api.ydlearning.com/)
-
-[redoc](https://api.ydlearning.com/redoc/)
+- [swagger](https://api.ydlearning.com/)
+- [redoc](https://api.ydlearning.com/redoc/)
 
 ## Modules
 
