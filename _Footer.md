@@ -1,1 +1,1 @@
-Y&D Learning
+**Young & Digital Learning** · [Interactive demo](https://younganddigitallearning.github.io/) · [Archived API reference](https://younganddigitallearning.github.io/ydl-api/) · [Source repositories](https://github.com/YoungAndDigitalLearning/ydl/wiki/Repository-Guide) · Fictional demonstration data · Academic portfolio
