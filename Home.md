@@ -28,6 +28,17 @@ Young & Digital Learning combines an original **Vue 2 frontend**, a **Django RES
 
 > **Project status:** Historical academic application and local restoration. Public demo accounts and sample content are fictional; the public Pages sites do not connect to a live Django backend.
 
+> **Project preservation notice**
+>
+> This wiki documents both the original university project
+> and its later restoration for portfolio demonstration.
+> The public GitHub Pages application uses fictional,
+> browser-local data and does not expose the historical
+> Django backend.
+>
+> The restored source code is available on the
+> [`feature/local-demo` branches](Repository-Guide).
+
 ## Explore the documentation
 
 | Start here                                                                                                 | What you will find                                         |
@@ -62,6 +73,27 @@ flowchart LR
 <p align="center"><img src="https://raw.githubusercontent.com/YoungAndDigitalLearning/.github/main/images/screenshots/student/02-dashboard.png" alt="Student dashboard with course navigation and events" width="940"></p>
 
 For the complete illustrated tour, see the [feature showcase](https://github.com/YoungAndDigitalLearning/ydl/wiki/Feature-Showcase).
+
+## Project Versions
+
+Young & Digital Learning is preserved in two development states:
+
+| Version                       | Branch               | Description                                                                                                                    |
+| ----------------------------- | -------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| **Original academic project** | `main` / `master`    | Historical application source code from the university project, with updated documentation and repository links.               |
+| **Restored local demo**       | `feature/local-demo` | Docker-based restoration, fictional sample data, frontend improvements, browser-based mock API, and GitHub Pages demo support. |
+
+The original implementation has intentionally been kept separate from the later restoration work.
+
+The public interactive demo is built from the restored frontend, while the Django backend remains available for local full-stack development.
+
+**Development branches:**
+
+- [Main project — local demo](https://github.com/YoungAndDigitalLearning/ydl/tree/feature/local-demo)
+- [Frontend — local demo](https://github.com/YoungAndDigitalLearning/ydl-front/tree/feature/local-demo)
+- [Backend — local demo](https://github.com/YoungAndDigitalLearning/ydl-api/tree/feature/local-demo)
+
+For example, the Django `seed_demo.py` management command belongs to the restored backend branch and is not part of the original academic implementation.
 
 ## Academic context
 
