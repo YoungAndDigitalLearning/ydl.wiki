@@ -1,20 +1,19 @@
 <p align="center"><img src="https://raw.githubusercontent.com/YoungAndDigitalLearning/.github/main/images/branding/ydl-logo.svg" alt="Young & Digital Learning logo" width="220"></p>
 
-# Young & Digital Learning — Project Wiki
+<h1 align="center">Young & Digital Learning — Project Wiki</h1>
 
 <p align="center">
   <!-- Website Online/Offline -->
   <a target="_blank" rel="noopener noreferrer" href="https://younganddigitallearning.github.io/">
     <img src="https://img.shields.io/website?url=https%3A%2F%2Fyounganddigitallearning.github.io%2F&style=for-the-badge&logo=githubpages&label=Demo&up_message=online&down_message=offline" alt="Public interactive demo availability">
   </a>
-  <!-- <a target="_blank" rel="noopener noreferrer" href="https://github.com/YoungAndDigitalLearning/younganddigitallearning.github.io/actions/workflows/deploy.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/YoungAndDigitalLearning/younganddigitallearning.github.io/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&label=Demo%20Deploy" alt="Frontend demo deployment workflow status">
-  </a> -->
   <!-- API Docs Online/Offline -->
   <a target="_blank" rel="noopener noreferrer" href="https://younganddigitallearning.github.io/ydl-api/">
     <img src="https://img.shields.io/website?url=https%3A%2F%2Fyounganddigitallearning.github.io%2Fydl-api%2F&style=for-the-badge&logo=swagger&label=API%20Docs&up_message=online&down_message=offline" alt="Archived API documentation availability">
   </a>
-  </br>
+</p>
+
+<p align="center">
   <!-- GitHub - Last commit -->
   <a target="_blank" rel="noopener noreferrer" href="https://github.com/YoungAndDigitalLearning/ydl/commits/feature/local-demo">
     <img src="https://img.shields.io/github/last-commit/YoungAndDigitalLearning/ydl/feature/local-demo?style=for-the-badge&logo=github&label=Last%20Commit" alt="Last commit on the local demo development branch">
